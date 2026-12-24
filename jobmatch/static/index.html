@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Remote Job Matcher</title>
+    <meta name="description" content="Rank remote job posts against your CV and see exactly which skills match." />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">◎</span>
+        <div>
+          <h1>Remote Job Matcher</h1>
+          <p class="tagline">Paste your CV, add job posts, and see which roles fit you best, and why.</p>
+        </div>
+      </div>
+      <a class="docs-link" href="/docs" target="_blank" rel="noopener">API docs</a>
+    </header>
+
+    <main class="layout">
+      <section class="panel" aria-labelledby="cv-heading">
+        <div class="panel-head">
+          <h2 id="cv-heading">1. Your CV</h2>
+          <button type="button" class="link-button" id="sample-cv">Use a sample CV</button>
+        </div>
+        <label class="visually-hidden" for="cv">CV text</label>
+        <textarea id="cv" rows="12" placeholder="Paste the text of your CV here: skills, projects, experience…"></textarea>
+        <div class="chips" id="cv-skills" aria-live="polite"></div>
+
+        <div class="panel-head jobs-head">
+          <h2>2. Job posts <span class="count" id="job-count">0</span></h2>
+          <button type="button" class="link-button" id="load-samples">Load sample jobs</button>
+        </div>
+        <ul class="job-list" id="job-list"></ul>
+
+        <details class="add-job">
+          <summary>Add a job post</summary>
+          <form id="job-form">
+            <label>Title <input name="title" required maxlength="200" placeholder="e.g. Junior Python Developer" /></label>
+            <label>Company <input name="company" maxlength="200" placeholder="optional" /></label>
+            <label>Description <textarea name="description" rows="5" required placeholder="Paste the job description"></textarea></label>
+            <button type="submit" class="secondary">Add job</button>
+          </form>
+        </details>
+
+        <button type="button" class="primary" id="match-button" disabled>Find my best matches</button>
+        <p class="error" id="error" role="alert" hidden></p>
+      </section>
+
+      <section class="panel results" aria-labelledby="results-heading">
+        <h2 id="results-heading">3. Results</h2>
+        <div id="results" aria-live="polite">
+          <p class="empty">Your ranked matches will appear here.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      Built with Python, scikit-learn and FastAPI ·
+      <a href="https://github.com/ayeshha-ak/remote-job-matcher">Source on GitHub</a>
+    </footer>
+
+    <template id="result-template">
+      <article class="result">
+        <div class="score" role="img"><svg viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="15.9" /><circle class="bar" cx="18" cy="18" r="15.9" /></svg><span class="score-value"></span></div>
+        <div class="result-body">
+          <h3 class="result-title"></h3>
+          <p class="result-meta"></p>
+          <div class="breakdown"></div>
+          <p class="label">Matched skills</p>
+          <div class="chips matched"></div>
+          <p class="label">Skills to learn</p>
+          <div class="chips missing"></div>
+          <p class="keywords"></p>
+        </div>
+      </article>
+    </template>
+
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>
