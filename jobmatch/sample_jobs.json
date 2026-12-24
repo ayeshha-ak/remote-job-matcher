@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Junior Machine Learning Engineer",
+    "company": "Lumen Analytics (example)",
+    "location": "Remote, worldwide",
+    "url": "",
+    "description": "Build and evaluate machine learning models for customer churn and demand forecasting. You will work in Python with scikit-learn, Pandas and NumPy, write unit tests with pytest, and ship models behind a FastAPI service running in Docker. Experience with SQL and Git is required. Nice to have: MLOps with MLflow and basic AWS."
+  },
+  {
+    "title": "AI Engineer (LLM & RAG)",
+    "company": "Paperline AI (example)",
+    "location": "Remote, EMEA time zones",
+    "url": "",
+    "description": "Design retrieval-augmented generation (RAG) pipelines over customer documents. Day to day you will use Python, LangChain or LlamaIndex, vector databases such as Qdrant or FAISS, and large language models via APIs. Prompt engineering, evaluation of retrieval quality and REST APIs with FastAPI are core to the role. Docker and CI/CD with GitHub Actions are a plus."
+  },
+  {
+    "title": "Frontend Developer (React / Next.js)",
+    "company": "Brightside Studio (example)",
+    "location": "Remote, Asia/Europe overlap",
+    "url": "",
+    "description": "Build fast, accessible web apps with React, Next.js and TypeScript. Strong HTML and CSS, responsive design and accessibility (WCAG) are required. You will consume REST APIs and GraphQL, write tests with Jest, and use Git daily. Familiarity with Tailwind CSS is a plus."
+  },
+  {
+    "title": "Python Backend Developer",
+    "company": "Ledgerly (example)",
+    "location": "Remote",
+    "url": "",
+    "description": "Develop REST APIs with Django and FastAPI for a payments platform. You will model data in PostgreSQL, cache with Redis, containerise services with Docker and deploy to AWS with CI/CD. Clean code, testing and clear written communication matter more than years of experience."
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Harbor Retail Group (example)",
+    "location": "Remote, Pakistan or Middle East",
+    "url": "",
+    "description": "Turn sales data into decisions. Strong SQL, Excel and data visualization with Power BI or Tableau. Python with Pandas for data analysis is a plus. You will present findings to non-technical stakeholders, so good communication is essential."
+  },
+  {
+    "title": "Full-Stack JavaScript Developer",
+    "company": "Orbitly (example)",
+    "location": "Remote, Americas",
+    "url": "",
+    "description": "Own features end to end with Node.js, Express and React. Data lives in MongoDB. We value TypeScript, REST API design, Docker and Agile teamwork. Experience with Kubernetes or GCP is a bonus."
+  },
+  {
+    "title": "NLP Research Intern",
+    "company": "Open Lingua Lab (example)",
+    "location": "Remote, part-time",
+    "url": "",
+    "description": "Help evaluate NLP models for low-resource languages. You will fine-tune transformer models with PyTorch and Hugging Face, analyse results with Pandas, and contribute to our open source evaluation toolkit on GitHub. Students welcome."
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "Stackwell Cloud (example)",
+    "location": "Remote",
+    "url": "",
+    "description": "Run production infrastructure on AWS and Azure with Terraform and Kubernetes. Automate builds with CI/CD, monitor Linux servers and write Bash and Python tooling. Docker expertise required."
+  }
+]
